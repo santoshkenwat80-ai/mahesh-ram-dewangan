@@ -1,0 +1,11 @@
+import { Router } from "express";
+import { SareeController } from '../controllers/SareeController.js';
+import { requireAdmin } from '../middleware/requireAdmin.js';
+const router = Router();
+router.get("/", SareeController.getAllSarees);
+router.get("/:idOrSlug", SareeController.getSareeById);
+router.post("/", requireAdmin, SareeController.createSaree);
+router.put("/:idOrSlug", requireAdmin, SareeController.updateSaree);
+router.delete("/:idOrSlug", requireAdmin, SareeController.deleteSaree);
+router.patch("/:idOrSlug/inventory", requireAdmin, SareeController.updateInventory);
+export default router;

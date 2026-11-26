@@ -1,0 +1,11 @@
+{
+  "name": "maheshram-dewangan-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maheshram Dewangan & Bros. - Pure JavaScript MERN Stack Storefront & Admin CMS",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:backend": "cd server && npm run dev",
+    "dev:frontend": "cd client && npm run dev"
+  }
+}
