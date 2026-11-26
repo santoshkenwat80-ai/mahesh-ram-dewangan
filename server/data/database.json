@@ -814,9 +814,150 @@
       "role": "customer",
       "createdAt": "2026-11-23T10:40:24.034Z",
       "addresses": []
+    },
+    {
+      "id": "usr-1795693851360",
+      "name": "krishana",
+      "email": "9319445251@mdhandloom.patron",
+      "phone": "9319445251",
+      "isPhoneVerified": true,
+      "isEmailVerified": false,
+      "role": "customer",
+      "createdAt": "2026-11-26T11:50:51.360Z",
+      "addresses": [
+        {
+          "fullName": "krishana",
+          "phone": "9319445251",
+          "pincode": "495687",
+          "state": "Chhattisgarh",
+          "city": "Raipur / Bilaspur / Durg",
+          "locality": "Raipur / Bilaspur / Durg",
+          "addressLine": "Village-Darang,Post-Darang,Dist-Janjgir-Champa, (C.G.)",
+          "type": "HOME",
+          "isDefault": true,
+          "id": "addr-1795693851126"
+        }
+      ]
     }
   ],
   "orders": [
+    {
+      "id": "ord-1795694140895",
+      "orderNumber": "SS-ORD-7117",
+      "userId": "usr-1795693851360",
+      "userEmail": "9319445251@mdhandloom.patron",
+      "userName": "krishana",
+      "items": [
+        {
+          "id": "item-1795693824965-0ns0",
+          "productId": "6acdcf0f3616432e70b32efd",
+          "product": {
+            "_id": "6acdcf0f3616432e70b32efd",
+            "name": "Gulabi Meera Pastel Tissue Chanderi Saree",
+            "slug": "gulabi-meera-pastel-tissue-chanderi-saree",
+            "price": 7499,
+            "originalPrice": 9999,
+            "discountPercent": 25,
+            "description": "Whisper-light Chanderi tissue silk saree in ethereal blush rose pink. Featuring miniature gold ashrafi bootis scattered throughout with a soft scalloped zari border.",
+            "category": "chanderi-organza",
+            "fabric": "Chanderi",
+            "color": "Blush Rose Pink",
+            "colorHex": "#d89ba6",
+            "occasion": "Party Wear",
+            "stock": 14,
+            "sku": "SS-CHA-003",
+            "images": [
+              "/src/assets/images/saree_chanderi_pastel_1791699001746.jpg",
+              "/src/assets/images/saree_banarasi_blue_1791699014715.jpg"
+            ],
+            "rating": 4.8,
+            "reviewsCount": 67,
+            "isFeatured": true,
+            "isBestSeller": false,
+            "isNewArrival": true,
+            "blousePieceIncluded": true,
+            "sareeLength": "5.5 meters saree + 0.8 meter unstitched blouse piece",
+            "careInstructions": "Dry clean recommended. Gentle hand steam ironing.",
+            "specifications": {
+              "Weave": "Fine Handwoven Chanderi Pattu",
+              "Zari": "Light Gold Muted Sheen",
+              "Origin": "Chanderi, Madhya Pradesh",
+              "Weight": "450 grams",
+              "Blouse": "Tonal silk with booti work"
+            },
+            "createdAt": "2026-09-20T10:00:00.000Z",
+            "__v": 0,
+            "updatedAt": "2026-11-25T04:19:51.748Z",
+            "artisan": "Chanderi Heritage Weaver Society, Madhya Pradesh",
+            "weavingTechnique": "Chanderi Pattu & Gossamer",
+            "id": "6acdcf0f3616432e70b32efd"
+          },
+          "quantity": 1,
+          "selectedBlouseOption": "Unstitched Fabric (Included)"
+        }
+      ],
+      "subtotal": 7499,
+      "discount": 0,
+      "shippingFee": 0,
+      "tax": 0,
+      "totalAmount": 7499,
+      "paymentMethod": "UPI",
+      "paymentStatus": "PAID",
+      "orderStatus": "OUT_FOR_DELIVERY",
+      "shippingAddress": {
+        "fullName": "krishana",
+        "phone": "9319445251",
+        "pincode": "495687",
+        "state": "Chhattisgarh",
+        "city": "Raipur / Bilaspur / Durg",
+        "locality": "Raipur / Bilaspur / Durg",
+        "addressLine": "Village-Darang,Post-Darang,Dist-Janjgir-Champa, (C.G.)",
+        "type": "HOME",
+        "isDefault": true,
+        "id": "addr-1795693851126"
+      },
+      "trackingNumber": "UPI-EXP-8429274",
+      "courierPartner": "BlueDart Air Express",
+      "estimatedDelivery": "2026-11-30",
+      "timeline": [
+        {
+          "status": "PLACED",
+          "title": "UPI Payment Confirmed",
+          "description": "Payment captured via UPI (mdhandloom@okaxis). Transaction Ref: UPI-TXN-1795694140801",
+          "timestamp": "26/11/2026, 5:25:40 pm",
+          "completed": true
+        },
+        {
+          "status": "CONFIRMED",
+          "title": "Order Confirmed",
+          "description": "Direct priority packaging assigned.",
+          "timestamp": "26/11/2026, 5:25:40 pm",
+          "completed": true
+        },
+        {
+          "status": "PACKED",
+          "title": "Packaging & Silk Mark Inspection",
+          "description": "Luxury muslin folding and Silk Mark verification.",
+          "timestamp": "Pending",
+          "completed": false
+        },
+        {
+          "status": "SHIPPED",
+          "title": "Dispatched with BlueDart Express",
+          "description": "Air express courier assigned.",
+          "timestamp": "Pending",
+          "completed": false
+        },
+        {
+          "status": "DELIVERED",
+          "title": "Delivered",
+          "description": "Handed over to customer.",
+          "timestamp": "Pending",
+          "completed": false
+        }
+      ],
+      "createdAt": "2026-11-26T11:55:40.964Z"
+    },
     {
       "id": "ord-1792148396996",
       "orderNumber": "SS-ORD-6916",
@@ -1597,6 +1738,17 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1795694141383-451",
+      "type": "NEW_ORDER",
+      "title": "Instant UPI Order SS-ORD-7117",
+      "message": "Paid ₹7,499 by krishana via UPI.",
+      "severity": "success",
+      "link": "/admin/orders",
+      "image": "/src/assets/images/saree_chanderi_pastel_1791699001746.jpg",
+      "isRead": true,
+      "createdAt": "2026-11-26T11:55:41.383Z"
+    },
     {
       "id": "notice-1795430424035-385",
       "type": "NEW_CUSTOMER",
